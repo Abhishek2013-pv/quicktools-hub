@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://Abhishek2013-pv.github.io/quicktools-hub/sitemap.xml
